@@ -14,5 +14,5 @@ jobs:
           node-version: "22"
           cache: "npm"
       - run: npm ci
-      - run: exit 1
+      - run: node --test
       - run: node scripts/build.mjs
